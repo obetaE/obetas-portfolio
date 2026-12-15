@@ -63,8 +63,8 @@ const About: React.FC = () => {
               I build products<br />
               <span className="accent-text">that matter.</span>
             </h3>
-            <p className="about-desc">I'm a fullstack developer and UI/UX designer who believes great software should feel invisible — effortless for the user, yet powerful under the hood. I bridge the gap between pixel-perfect design and production-grade code.</p>
-            <p className="about-subdesc">With deep expertise in Next.js, React, and Figma, I deliver end-to-end solutions — from concept and wireframe to deployment and scale. Every line of code is intentional; every design decision is purposeful.</p>
+            <p className="about-desc">I'm a fullstack developer and UI/UX designer who builds web and mobile products that feel effortless for users and are powerful under the hood. I bridge the gap between pixel-perfect design and production-grade code.</p>
+            <p className="about-subdesc">With expertise in Next.js, React, React Native, Express, MongoDB, and Figma, I deliver end-to-end solutions — from concept and wireframe to mobile apps, APIs, deployment, and scale. Every line of code is intentional; every design decision is purposeful.</p>
           </div>
           <div className="about-stats">
             <div className="stats-grid reveal" style={{ transitionDelay: '0.15s' }}>
